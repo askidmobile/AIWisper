@@ -1,5 +1,7 @@
 # AIWisper
 
+[Telegram-канал](https://t.me/ArchTeamAI) · [X (Twitter)](https://x.com/askid_mobile)
+
 **AIWisper** — десктопное приложение для локальной транскрипции речи с диаризацией спикеров. Все данные обрабатываются на устройстве без отправки в облако.
 
 ![macOS](https://img.shields.io/badge/macOS-13+-blue)
